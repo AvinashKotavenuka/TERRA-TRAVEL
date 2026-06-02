@@ -1,0 +1,6 @@
+{
+  "name": "Tourism Information and Booking Portal",
+  "description": "An interactive, fully responsive travel and tourism platform for exploring stunning destinations, booking customizable tours, and managing reservations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

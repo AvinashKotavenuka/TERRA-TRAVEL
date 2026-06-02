@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Cormorant Garamond", serif;
+  
+  /* Natural Tones palette tokens */
+  --color-bg-soft: #FDFCF8;
+  --color-sage: #7C8363;
+  --color-clay: #B67352;
+  --color-sand: #E2D1C3;
+  --color-ink: #2D2926;
+
+  /* Redefining emerald variables to render luxurious Sage Green */
+  --color-emerald-50: #F7F7F3;
+  --color-emerald-100: #EBECE1;
+  --color-emerald-250: #DADDCE;
+  --color-emerald-200: #D5D8C4;
+  --color-emerald-300: #C0C5AA;
+  --color-emerald-400: #A2A98A;
+  --color-emerald-500: #7C8363; /* Base Sage */
+  --color-emerald-600: #7C8363; /* Base Sage */
+  --color-emerald-700: #656B50;
+  --color-emerald-800: #4C503B;
+  --color-emerald-900: #3C3E2E;
+  --color-emerald-950: #25281D;
+
+  /* Map amber range to our earthy Terracotta Clay */
+  --color-amber-50: #FBF4F1;
+  --color-amber-100: #F6E5DC;
+  --color-amber-200: #ECC7B4;
+  --color-amber-300: #E0A487;
+  --color-amber-400: #D27E58;
+  --color-amber-500: #B67352; /* Base Clay */
+  --color-amber-600: #B67352; /* Base Clay */
+  --color-amber-700: #935A3F;
+  --color-amber-800: #7A4A34;
+  --color-amber-900: #643E2B;
+  --color-amber-950: #361F14;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-bg-soft);
+    color: var(--color-ink);
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+  }
+}
